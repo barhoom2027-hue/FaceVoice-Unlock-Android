@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FaceVoice" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#0F5B4C</item>
+        <item name="colorPrimaryVariant">#094438</item>
+        <item name="colorSecondary">#D5A642</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">#092F29</item>
+        <item name="android:navigationBarColor">#092F29</item>
+    </style>
+</resources>
